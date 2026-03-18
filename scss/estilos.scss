@@ -1,0 +1,36 @@
+@import "variables";
+@import "mixins";
+@import "base";
+
+// Asegurar carga de custom CSS despues de Bootstrap
+nav a { color: white !important; }
+
+.hero {
+  @include sombra;
+  animation: fadeIn 0.8s ease-out;
+  text-align: center;
+  padding: 40px;
+}
+
+.autos {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+  article {
+    background: $gris-card;
+    padding: 15px;
+    border-radius: 8px;
+    text-align: center;
+    @include sombra;
+    animation: fadeIn 0.8s ease-out;
+    img { width: 100%; border-radius: 6px; }
+    a { @include boton; margin-top: 10px; }
+  }
+}
+
+@media (min-width: 768px) {
+  .autos { grid-template-columns: repeat(2, 1fr); }
+}
+@media (min-width: 1024px) {
+  .autos { grid-template-columns: repeat(3, 1fr); }
+}

@@ -1,0 +1,19 @@
+body {
+  font-family: $fuente;
+  background: linear-gradient(to bottom, #f7f9fc, #e6ecf5);
+  color: $texto;
+  margin: 0;
+}
+header {
+  background: linear-gradient(135deg, $azul-vw, $azul-claro);
+  color: $blanco;
+  text-align: center;
+  padding: 40px 20px;
+}
+footer {
+  background-color: $azul-vw;
+  color: $blanco;
+  text-align: center;
+  padding: 15px;
+  margin-top: 40px;
+}
